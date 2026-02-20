@@ -257,10 +257,7 @@ Service-Disabled Veteran-Owned Small Business
 
 ## 📜 License
 
-Proprietary — All Rights Reserved  
-Copyright © 2026 NeatLabs™
-
-Unauthorized copying or distribution is prohibited.
+MIT
 
 ---
 
