@@ -251,7 +251,7 @@ Always:
 NeatLabs™  
 https://neatlabs.ai
 
-Service-Disabled Veteran-Owned Small Business
+Veteran-Owned Small Business
 
 ---
 
