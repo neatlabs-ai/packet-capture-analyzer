@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# Captures and reports hold real addresses, names and logins. Keep them out of git.
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+*_report.html
